@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replace-prefix-lint"
+version = "0.1.0"
+description = "Flag str.replace(P, '') that is guarded by startswith/endswith(P) and should be removeprefix/removesuffix."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["lint", "linter", "ast", "removeprefix", "removesuffix", "static-analysis"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://github.com/patchwright/replace-prefix-lint"
+Issues = "https://github.com/patchwright/replace-prefix-lint/issues"
+
+[project.scripts]
+replace-prefix-lint = "replace_prefix_lint:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["replace_prefix_lint"]
